@@ -1,0 +1,10 @@
+:root{--carta:#faf9f6;--inchiostro:#1c1c1e;--piano:#5c5c61;--riga:#dcdad3}
+@media (prefers-color-scheme:dark){:root{--carta:#161618;--inchiostro:#f0efec;--piano:#a5a5ab;--riga:#36363a}}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:18px/1.6 Charter,"Charis SIL",Georgia,serif}
+main{max-width:38rem;margin:0 auto;padding:3.5rem 1.4rem 4rem}
+h1{font-size:2rem;line-height:1.2;margin:1.2rem 0 .6rem}
+h2{font-size:1.15rem;margin:2rem 0 .3rem}
+p{margin:.5rem 0}
+a{color:inherit;text-underline-offset:.2em}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--riga);color:var(--piano);font-size:.9rem}
+svg{display:block}
